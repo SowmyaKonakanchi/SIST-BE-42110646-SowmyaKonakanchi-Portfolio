@@ -23,11 +23,6 @@ This repository is my **portfolio**, showcasing projects in AI, automation, chat
 - Detects hand gestures for controlling applications.  
 - Applied computer vision + ML concepts.  
 
-### 4. Smart Health Forecasting System (Final Year Project)
-- **Tech:** Python, Machine Learning  
-- Predicts potential health issues based on datasets.  
-- Uses ML models for forecasting and preventive insights.  
-
 ---
 
 ## 🎓 Training & Internships
@@ -41,6 +36,20 @@ This repository is my **portfolio**, showcasing projects in AI, automation, chat
 - MongoDB Basics  
 - Python Programming – Infosys Springboard  
 - Database Management Systems – NPTEL (IIT-M)  
+
+---
+
+## 🏆 Achievements
+- Active member of **IEEE**, participated in tech workshops and industry sessions.  
+- Delivered a **team project integrating front-end, back-end, and database systems**, demonstrating full-stack skills.  
+- Participated in **college tech clubs**, contributing to discussions and collaborative projects.  
+
+---
+
+## 📬 Contact
+- **Email:** sowmyakonakanchi7@gmail.com  
+- **LinkedIn:** [linkedin.com/in/sowmyakonakanchi2004](https://www.linkedin.com/in/sowmyakonakanchi2004)  
+- **GitHub:** [github.com/SowmyaKonakanchi](https://github.com/SowmyaKonakanchi) 
 
 ---
 
