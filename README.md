@@ -51,9 +51,4 @@ This repository is my **portfolio**, showcasing projects in AI, automation, chat
 - **LinkedIn:** [linkedin.com/in/sowmyakonakanchi2004](https://www.linkedin.com/in/sowmyakonakanchi2004)  
 - **GitHub:** [github.com/SowmyaKonakanchi](https://github.com/SowmyaKonakanchi) 
 
----
-
-## 📬 Contact
-- **Email:** sowmyakonakanchi7@gmail.com  
-- **LinkedIn:** [linkedin.com/in/sowmyakonakanchi2004](https://www.linkedin.com/in/sowmyakonakanchi2004)  
-- **GitHub:** [github.com/SowmyaKonakanchi](https://github.com/SowmyaKonakanchi)  
+--- 
